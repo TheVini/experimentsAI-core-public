@@ -5,7 +5,7 @@ with negative results reported as carefully as positive ones. This repository is
 experiment lives in its own public repository (code, configs, pinned environment, run logs, results, README with
 the pre-registered hypothesis and analysis plan), and gets a Zenodo DOI when it is archived.
 
-Author: Vinicius Gomes de Barros ([ORCID 0009-0008-5124-9603](https://orcid.org/0009-0008-5124-9603)), [LinkedIn](https://www.linkedin.com/in/vinicius-g-9364885a/)).
+Author: Vinicius Gomes de Barros ([ORCID 0009-0008-5124-9603](https://orcid.org/0009-0008-5124-9603), [LinkedIn](https://www.linkedin.com/in/vinicius-g-9364885a/)).
 Code is released under the [MIT License](LICENSE); text, results and documentation under [CC BY 4.0](LICENSE-docs).
 
 ## Experiments
